@@ -1,3 +1,4 @@
+
 ### How to avoid dependency of struct to make your code testable
 
 It is very common that we have a service, which needs to use some other service (or may be some service from some liberary). 
