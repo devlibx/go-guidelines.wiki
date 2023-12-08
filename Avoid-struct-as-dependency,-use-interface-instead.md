@@ -1,4 +1,5 @@
 ### How to avoid dependency of struct to make your code testable
+
 It is very common that we have a service, which needs to use some other service (or may be some service from some liberary). 
 So sometime we directly use the structs from the other service or lib. This makes it very hard for your to test your code. 
 Yes, you can test some cases, but if you want to simulate errors then it becomes difficult. 
