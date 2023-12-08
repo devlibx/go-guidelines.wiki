@@ -4,6 +4,9 @@
 It is very common that we have a service, which needs to use some other service (or may be some service from some liberary). 
 So sometime we directly use the structs from the other service or lib. This makes it very hard for your to test your code. 
 Yes, you can test some cases, but if you want to simulate errors then it becomes difficult. 
+```shell
+use commit "ffde2dbfdd2e7760108d7ff5835b050657ffec8f" to get the sample code to run
+```
 
 
 ##### Sample service 
